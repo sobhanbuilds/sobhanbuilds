@@ -114,17 +114,33 @@ I combine independent problem-solving with AI-assisted development to move from 
 
 ## HOW I BUILD
 
-I use AI as a development partner, not as a substitute for thinking.
 
-My workflow combines:
+<h2 align="center">🧠 HOW I BUILD</h2>
 
-- Problem analysis and solution exploration.
-- AI-assisted implementation.
-- Iterative development.
-- Manual and AI-assisted testing.
-- Continuous refinement.
+<p align="center">
+  <b>AI is my development partner. Product thinking drives the process.</b>
+</p>
 
-I believe the ability to understand problems, guide development, and turn ideas into working products is one of the most valuable skills in modern software creation.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>01. THINK</h3>
+      Understand the problem, explore possibilities, and define a practical solution.
+    </td>
+    <td align="center" width="33%">
+      <h3>02. BUILD</h3>
+      Turn ideas into functional products through AI-assisted development.
+    </td>
+    <td align="center" width="33%">
+      <h3>03. REFINE</h3>
+      Test, evaluate, fix, and continuously improve the result.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>I focus on guiding the process and creating useful outcomes — not just generating code.</sub>
+</p>
 
 ## CURRENT FOCUS
 
