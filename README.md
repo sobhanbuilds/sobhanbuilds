@@ -89,7 +89,6 @@ I combine independent problem-solving with AI-assisted development to move from 
   </tr>
 </table>
 
-## TECHNOLOGY STACK
 
 <h2 align="center">⚡ TECHNOLOGY STACK</h2>
 
@@ -112,7 +111,6 @@ I combine independent problem-solving with AI-assisted development to move from 
   <sub>Technologies I've used across my projects, with AI-assisted development as part of my workflow.</sub>
 </p>
 
-## HOW I BUILD
 
 
 <h2 align="center">🧠 HOW I BUILD</h2>
