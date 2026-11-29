@@ -91,31 +91,26 @@ I combine independent problem-solving with AI-assisted development to move from 
 
 ## TECHNOLOGY STACK
 
-### Frontend
+<h2 align="center">⚡ TECHNOLOGY STACK</h2>
 
-React · TypeScript · Vite · Tailwind CSS · React Router · Framer Motion
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,html,css,tailwind,vite&theme=dark" />
+</p>
 
-### Backend
+<h3 align="center">Backend & Database</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,py,postgres,prisma&theme=dark" />
+</p>
 
-Node.js · NestJS · Express
+<h3 align="center">Tools & Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,bash,linux,npm&theme=dark" />
+</p>
 
-### Database & ORM
-
-PostgreSQL · Prisma ORM
-
-### Authentication & Communication
-
-JWT · Bcrypt · SMS OTP · MeliPayamak
-
-### Testing & Development
-
-Playwright · npm Workspaces · ESLint
-
-### Infrastructure
-
-Linux · Nginx · PM2 · systemd
-
-<sub>Stack based on DigiTimeFlow's repository dependencies and documented configuration. Production versions and deployment details may differ.</sub>
+<p align="center">
+  <sub>Technologies I've used across my projects, with AI-assisted development as part of my workflow.</sub>
+</p>
 
 ## HOW I BUILD
 
