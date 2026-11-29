@@ -34,41 +34,60 @@ I combine independent problem-solving with AI-assisted development to move from 
 - Test, refine, and improve continuously.
 - Focus on creating usable products, not just writing code.
 
-## SELECTED PROJECTS
 
-### 01 — DigiTimeFlow
+<h2 align="center">✦ SELECTED PROJECTS ✦</h2>
+<p align="center">
+  <sub>Ideas transformed into real-world digital products.</sub>
+</p>
 
-**Appointment Booking & Management Platform**
-
-A subscription-based appointment booking platform designed to help service providers manage their scheduling workflow.
-
-Key capabilities include:
-
-- Customizable booking pages based on business branding.
-- Automated online appointment booking.
-- Manual appointment management.
-- SMS appointment reminders.
-- Notifications for new booking requests.
-- Customer management and activity insights.
-- Financial reports and service statistics.
-
-I led the project from initial idea and product design to frontend and backend development, working with AI as a development partner.
-
-[Explore DigiTimeFlow →](https://digitimeflow.ir)
-
-<sub>Live product · Independently developed with AI assistance</sub>
-
-### 02 — Digital Card Editor
-
-**Visual Website Builder for Digital Invitations**
-
-An internal visual editor for designing and publishing interactive digital invitation websites.
-
-Unlike traditional invitation tools that generate static images, this editor creates actual web pages that can be customized and published through dedicated URLs.
-
-The concept also opens the door to interactive features such as forms and data collection.
-
-<sub>Internal project · Not publicly released</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">01. DigiTimeFlow</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/LIVE_PRODUCT-176BFF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+      </p>
+      <p align="center">
+        <b>Appointment Booking & Management</b>
+      </p>
+      <p>
+        A subscription-based booking platform designed to simplify appointment management for service businesses.
+      </p>
+      <ul>
+        <li>Customizable booking pages</li>
+        <li>Automated online reservations</li>
+        <li>SMS reminders and notifications</li>
+        <li>Customer and financial analytics</li>
+      </ul>
+      <p align="center">
+        <a href="https://digitimeflow.ir">
+          <img src="https://img.shields.io/badge/EXPLORE_PROJECT-873BFF?style=for-the-badge&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">02. Digital Card Editor</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/INTERNAL_PROJECT-6633CC?style=for-the-badge&logoColor=white" />
+      </p>
+      <p align="center">
+        <b>Interactive Digital Website Builder</b>
+      </p>
+      <p>
+        A visual editor for designing and publishing interactive digital invitation websites.
+      </p>
+      <ul>
+        <li>Visual drag-and-design experience</li>
+        <li>Real web pages, not static images</li>
+        <li>Dedicated publishing URLs</li>
+        <li>Potential for interactive forms and data collection</li>
+      </ul>
+      <p align="center">
+        <sub>Currently under internal development.</sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## TECHNOLOGY STACK
 
