@@ -11,7 +11,7 @@
 
 Building practical digital products through problem-solving, AI-assisted development, and continuous iteration.
 
-[Portfolio](https://digitimeflow.ir) · [Email](mailto:sobhan.builds@gmail.com) · [GitHub](https://github.com/sobhanbuilds)
+[Featured Product](https://digitimeflow.ir) · [Email](mailto:sobhan.builds@gmail.com) · [GitHub](https://github.com/sobhanbuilds)
 
 </div>
 
@@ -34,6 +34,7 @@ I combine independent problem-solving with AI-assisted development to move from 
 - Test, refine, and improve continuously.
 - Focus on creating usable products, not just writing code.
 
+---
 
 <h2 align="center">✦ SELECTED PROJECTS ✦</h2>
 <p align="center">
@@ -83,12 +84,13 @@ I combine independent problem-solving with AI-assisted development to move from 
         <li>Potential for interactive forms and data collection</li>
       </ul>
       <p align="center">
-        <sub>Currently under internal development.</sub>
+        <sub>Private project · Not publicly released</sub>
       </p>
     </td>
   </tr>
 </table>
 
+---
 
 <h2 align="center">⚡ TECHNOLOGY STACK</h2>
 
@@ -104,14 +106,14 @@ I combine independent problem-solving with AI-assisted development to move from 
 
 <h3 align="center">Tools & Development</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,bash,linux,npm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm&theme=dark" />
 </p>
 
 <p align="center">
   <sub>Technologies I've used across my projects, with AI-assisted development as part of my workflow.</sub>
 </p>
 
-
+---
 
 <h2 align="center">🧠 HOW I BUILD</h2>
 
@@ -140,13 +142,14 @@ I combine independent problem-solving with AI-assisted development to move from 
   <sub>I focus on guiding the process and creating useful outcomes — not just generating code.</sub>
 </p>
 
+---
+
 ## CURRENT FOCUS
 
-- Building practical AI-powered software products.
-- Exploring SaaS platforms and automation.
-- Improving software engineering foundations.
-- Experimenting with new ideas and technologies.
-- Creating independent and scalable digital products.
+- Building and launching independent software products.
+- Exploring AI-powered applications and SaaS opportunities.
+- Strengthening software engineering and product development skills.
+- Turning practical ideas into scalable digital solutions.
 
 ---
 
